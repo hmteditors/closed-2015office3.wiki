@@ -1,5 +1,6 @@
 Paleography
 >for Iliad text: done, validated, verified
+
 >for Main Scholia: started 
 
 
