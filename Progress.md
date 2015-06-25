@@ -1,17 +1,23 @@
-Paleography: done, validated, verified
+Paleography
+>for Iliad text: done, validated, verified
+>for Main Scholia: started 
 
-Text to Image of Iliad text: done
 
 Hard Copy Editing: done
 
-XML of Iliad text: done, validated (4 problems)
+XML of Iliad text: done, validated (2 problems)
 
-Text to Image of Main Scholia:
+Text to Image
 
-Text to Image of InterLinear Scholia: done
+>of Iliad text: done
 
-Text to Image of InterMarginal Scholia: done
+>of Main Scholia: done
 
-Text to Image of Exterior Scholia: NONE
+>of InterLinear Scholia: done
 
-Text to Image of Interior Scholia: NONE
+>of InterMarginal Scholia: done
+
+>of Exterior Scholia: NONE
+
+>of Interior Scholia: NONE
+
