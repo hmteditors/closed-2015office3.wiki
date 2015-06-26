@@ -1,7 +1,7 @@
 Paleography
 >for Iliad text: done, validated, verified
 
->for Main Scholia: done, validated 
+>for Main Scholia: done, validated, verified
 
 
 Hard Copy Editing: done
