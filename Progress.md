@@ -22,3 +22,14 @@ Text to Image
 
 >of Interior Scholia: NONE
 
+XML of Scholia
+
+>Main
+
+>InterLinear
+
+>InterMarginal
+
+>Exterior: NONE
+
+>Interior: NONE
