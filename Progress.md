@@ -24,11 +24,17 @@ Text to Image
 
 XML of Scholia
 
->Main
+>Main: 
+>>1: typed
+>>2:
+>>3:
+>>4:
+>>5:
+>>6:
 
->InterLinear
+>InterLinear:
 
->InterMarginal
+>InterMarginal:
 
 >Exterior: NONE
 
