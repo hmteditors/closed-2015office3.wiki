@@ -27,9 +27,9 @@ XML of Scholia
 >Main: 
 >>1: typed
 
->>2:
+>>2: typed
 
->>3:
+>>3: copied from Erbse
 
 >>4:
 
