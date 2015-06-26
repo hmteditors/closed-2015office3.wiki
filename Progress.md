@@ -26,15 +26,30 @@ XML of Scholia
 
 >Main: 
 >>1: typed
+
 >>2:
+
 >>3:
+
 >>4:
+
 >>5:
+
 >>6:
 
 >InterLinear:
 
+>>1:
+
+>>2:
+
 >InterMarginal:
+
+>>1:
+
+>>2:
+
+>>3:
 
 >Exterior: NONE
 
