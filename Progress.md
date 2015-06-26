@@ -6,7 +6,7 @@ Paleography
 
 Hard Copy Editing: done
 
-XML of Iliad text: done, validated (2 problems)
+XML of Iliad text: done, validated, verified
 
 Text to Image
 
