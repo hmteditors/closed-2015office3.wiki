@@ -29,7 +29,7 @@ XML of Scholia
 
 >>2: typed
 
->>3: copied from Erbse
+>>3: typed
 
 >>4:
 
