@@ -31,7 +31,7 @@ XML of Scholia
 
 >>3: typed
 
->>4:
+>>4: typed
 
 >>5:
 
