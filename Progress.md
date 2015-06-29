@@ -24,7 +24,7 @@ Text to Image
 
 XML of Scholia
 
->Main: 
+>Main: typed (will not validate)
 >>1: typed
 
 >>2: typed
@@ -33,9 +33,9 @@ XML of Scholia
 
 >>4: typed
 
->>5:
+>>5: typed
 
->>6:
+>>6: typed
 
 >InterLinear:
 
