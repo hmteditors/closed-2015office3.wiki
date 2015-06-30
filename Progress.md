@@ -1,4 +1,4 @@
-Paleography: done, validated, verified
+#Paleography: done, validated, verified
 >for Iliad text: done, validated, verified
 
 >for Main Scholia: done, validated, verified
@@ -6,7 +6,7 @@ Paleography: done, validated, verified
 
 Hard Copy Editing: done
 
-XML of Iliad text: done, validated, verified
+#XML of Iliad text: done, validated, verified
 
 Text to Image: done
 
@@ -22,7 +22,7 @@ Text to Image: done
 
 >of Interior Scholia: NONE
 
-XML of Scholia: done, validated, verified (7 lexical problems in issues)
+#XML of Scholia: done, validated, verified (7 lexical problems in issues)
 
 >Main: done
 >>1: typed
