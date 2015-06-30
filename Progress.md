@@ -37,19 +37,19 @@ XML of Scholia
 
 >>6: typed
 
->InterLinear:
+>InterLinear: typed (two typing problems), (will not validate
 
->>1:
+>>1: typed
 
->>2:
+>>2: typed
 
->InterMarginal:
+>InterMarginal: typed (will not validate)
 
->>1:
+>>1: typed
 
->>2:
+>>2: typed
 
->>3:
+>>3: typed
 
 >Exterior: NONE
 
