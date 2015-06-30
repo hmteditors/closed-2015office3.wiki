@@ -4,11 +4,11 @@
 >for Main Scholia: done, validated, verified
 
 
-Hard Copy Editing: done
+#Hard Copy Editing: done
 
 #XML of Iliad text: done, validated, verified
 
-Text to Image: done
+#Text to Image: done
 
 >of Iliad text: done
 
