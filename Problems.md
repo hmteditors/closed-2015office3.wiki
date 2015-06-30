@@ -8,7 +8,3 @@
 
 > how to record an alternate word ending
 
-#Validation
-
-Lexical tokenization is not running for scholia
->dse ran for all
