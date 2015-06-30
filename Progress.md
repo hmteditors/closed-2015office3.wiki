@@ -1,4 +1,4 @@
-Paleography
+Paleography: done, validated, verified
 >for Iliad text: done, validated, verified
 
 >for Main Scholia: done, validated, verified
@@ -8,7 +8,7 @@ Hard Copy Editing: done
 
 XML of Iliad text: done, validated, verified
 
-Text to Image
+Text to Image: done
 
 >of Iliad text: done
 
@@ -22,9 +22,9 @@ Text to Image
 
 >of Interior Scholia: NONE
 
-XML of Scholia
+XML of Scholia: done, validated, verified (7 lexical problems in issues)
 
->Main: typed (will not validate)
+>Main: done
 >>1: typed
 
 >>2: typed
@@ -37,13 +37,13 @@ XML of Scholia
 
 >>6: typed
 
->InterLinear: typed (two typing problems), (will not validate
+>InterLinear: done (typing problems)
 
 >>1: typed
 
 >>2: typed
 
->InterMarginal: typed (will not validate)
+>InterMarginal: done
 
 >>1: typed
 
