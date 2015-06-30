@@ -11,6 +11,6 @@ Alternate Ending
 
 >urn:cite:hmt:vaimg.VA251VN-0753
 
->>urn:cite:hmt:vaimg.VA251VN-0753@0.651,0.5275,0.0583,0.0249
+>>urn:cite:hmt:vaimg.VA251VN-0753@0.6176,0.5274,0.0943,0.0255
 
 >>urn:cts:greekLit:tlg0012.tlg001.msA:19.17
