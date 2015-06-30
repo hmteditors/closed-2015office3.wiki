@@ -22,7 +22,7 @@
 
 >of Interior Scholia: NONE
 
-#XML of Scholia: done, validated, verified (7 lexical problems in issues)
+#XML of Scholia: done, validated, verified (5 lexical problems in issues)
 
 >Main: done
 >>1: typed
