@@ -37,7 +37,7 @@
 
 >>6: typed
 
->InterLinear: done (typing problems)
+>InterLinear: done
 
 >>1: typed
 
