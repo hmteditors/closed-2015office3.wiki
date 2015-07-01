@@ -1,4 +1,24 @@
+# Office 3
 
+---
+
+## Context
+
+- *Iliad* 19.5
+- [251 verso][folio251v]
+- Achilles crying over Patroclus
+
+---
+
+##Question
+
+How does the crying connect in the passages?
+
+---
+
+![Scholion][Scholion2]
+
+---
 
 ## Main Scholion 2
 
