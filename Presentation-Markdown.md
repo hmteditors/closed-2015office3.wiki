@@ -1,7 +1,7 @@
-# Tears of heroes #
+# Tears of Heroes #
 
 
-Janey Capers, Corey, Maike
+Maike van Haeringen, Janey Capers Newland, Corey Scannell
 
 
 
@@ -26,10 +26,11 @@ Janey Capers, Corey, Maike
 
 
 
->He (Homer) brings all heroes to tears easily for the sake of ?*simplicity*?. Agamemnon, Patroclus, Odysseus to whom he also applies the simile of the widow. Great men are always very tearful. λιγέως means ὀξέως (sharply) or ἡδέως (pleasantly) for "eventually a man even delights in pain". 
+>He (Homer) brings all heroes to tears easily because of their openheartedness. Agamemnon, Patroclus, Odysseus to whom he also applies the simile of the widow. Great men are always very tearful. λιγέως means ὀξέως (sharply) or ἡδέως (pleasantly) for "eventually a man even delights in pain". 
 
 
 ---
+
 
 ## Comparisions
 
@@ -37,14 +38,6 @@ Janey Capers, Corey, Maike
 1. Patroclus *Il*. 16.2-4
 1. Odysseus  *Od*. 8.521-531
     
-
-
----
-
-##Question
-
-How does the crying connect in the passages?
-
 
 
 ---
@@ -73,9 +66,52 @@ Odysseus shrank and tears wet his cheeks beneath his eyelids like a woman who la
 
 ---
 
+##Question
+
+How does the crying connect in the passages?
+
+---
+
+## Why is Odysseus Different?
+
+- Use widow simile not the fountain simile
+- One who does not die in the narrative
+
+---
+
+## Similar Scholion in Venetus B
+
+![Scholion][VenB]
+
+---
+## Differences
+
+- ἥδεται instead of τέρπεται
+
+    - multiform within the scholion
+
+- does not have references to the other heroes
+
+---
+
+## Connotations of Crying
+
+
+- τέρπεται / ἥδεται
+
+- ἐσθλοί
+
+- εμπαθῶς
+
+- πετρός
+
+---
+
 ## Textual Interplay
 
 μετα γάρ τε καὶ ἄλγεσι τέρπεται ἀνήρ (Od.15.400)
+
+
 
 ---
 
@@ -98,3 +134,5 @@ Venetus B has nearly the same Main Scholion
 [folio251v]: http://www.homermultitext.org/hmt-digital/facs?urn=urn%3Acite%3Ahmt%3AmsA.251v
 
 [Scholion2]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA251VN-0753.tif&RGN=0.222,0.3065,0.229,0.0872&WID=9000&CVT=JPEG
+
+[VenB]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenB/VB260RN-0704.tif&RGN=0.611,0.429,0.23,0.0849&WID=9000&CVT=JPEG
