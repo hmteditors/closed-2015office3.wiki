@@ -1,24 +1,4 @@
-# Office 3
 
----
-
-## Context
-
-- *Iliad* 19.5
-- [251 verso][folio251v]
-- Achilles crying over Patroclus
-
----
-
-##Question
-
-How does the crying connect in the passages?
-
----
-
-![Scholion][Scholion2]
-
----
 
 ## Main Scholion 2
 
@@ -30,7 +10,7 @@ How does the crying connect in the passages?
 πάντας τοὺς ήρωας ἁπλότητος χάριν εὐχερῶς ἐπὶ δάκρυα ἄγει. Ἀγαμέμνονα. Πάτροκλοv Ὀδυσσέα ἐφ οὗ καὶ τὴν παραβολὴν τῆς χείρας ἔλαβεν. αἰεὶ δ' ἀριδάκρυες ἄνδρες ἐσθλοί·λιγέως δὲ ὀξέως ἠ ἡδέως μετα γάρ τε καὶ ἄλγεσι τέρπεταιἀνήρ λιγέως
 
 ---
-## Tranlation
+## Translation
 
 He (Homer) brings all heroes to tears easily for the sake of simplicity. Agamemnon, Patroclus, Odysseus to whom he also applies the simile of the widow. Great men are always very tearful. λιγέως means ὀξέως (sharply) or ἡδέως (pleasantly) for "eventually a man even delights in pain". 
 
