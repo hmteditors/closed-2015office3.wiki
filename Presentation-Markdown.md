@@ -22,16 +22,10 @@ How does the crying connect in the passages?
 
 ## Main Scholion 2
 
+**Lemma**κλαίοντα λιγέωσ
+**Scholion**πάντας τοὺς ήρωας ἁπλότητος χάριν εὐχερῶς ἐπὶ δάκρυα ἄγει. Ἀγαμέμνονα. Πάτροκλοv Ὀδυσσέα ἐφ οὗ καὶ τὴν παραβολὴν τῆς χείρας ἔλαβεν. αἰεὶ δ' ἀριδάκρυες ἄνδρες ἐσθλοί·λιγέως δὲ ὀξέως ἠ ἡδέως μετα γάρ τε καὶ ἄλγεσι τέρπεταιἀνήρ λιγέως
 
-**Lemma**
-κλαίοντα λιγέωσ
-
-**Scholion**
-πάντας τοὺς ήρωας ἁπλότητος χάριν εὐχερῶς ἐπὶ δάκρυα ἄγει. Ἀγαμέμνονα. Πάτροκλοv Ὀδυσσέα ἐφ οὗ καὶ τὴν παραβολὴν τῆς χείρας ἔλαβεν. αἰεὶ δ' ἀριδάκρυες ἄνδρες ἐσθλοί·λιγέως δὲ ὀξέως ἠ ἡδέως μετα γάρ τε καὶ ἄλγεσι τέρπεταιἀνήρ λιγέως
-
----
 ## Translation
-
 He (Homer) brings all heroes to tears easily for the sake of simplicity. Agamemnon, Patroclus, Odysseus to whom he also applies the simile of the widow. Great men are always very tearful. λιγέως means ὀξέως (sharply) or ἡδέως (pleasantly) for "eventually a man even delights in pain". 
 
 ---
@@ -77,9 +71,17 @@ Odysseus shrank and tears wet his cheeks beneath his eyelids like a woman who la
 
 ---
 
+## Textual Interplay
+
+μετα γάρ τε καὶ ἄλγεσι τέρπεταιἀνήρ (Od.15.400)
+
+---
+
 ## Continuing Questions
 
 - Why does he do this for ἁπλότητος (simplicity)?
+
+- Look at possible scholia in Odyssey
 
 ---
 
