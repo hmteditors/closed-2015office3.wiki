@@ -93,4 +93,4 @@ Venetus B has nearly the same Main Scholion
 
 [folio251v]: http://www.homermultitext.org/hmt-digital/facs?urn=urn%3Acite%3Ahmt%3AmsA.251v
 
-[Scholion2]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA251VN-0753.tif&RGN=0.222,0.3065,0.229,0.1195&WID=9000&CVT=JPEG
+[Scholion2]: http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA251VN-0753.tif&RGN=0.222,0.3065,0.229,0.0872&WID=9000&CVT=JPEG
