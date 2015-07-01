@@ -1,4 +1,10 @@
-# Office 3
+# Tears of heroes #
+
+
+Janey Capers, Corey, Maike
+
+
+
 
 ---
 
@@ -10,40 +16,36 @@
 
 ---
 
-##Question
-
-How does the crying connect in the passages?
-
----
-
 ![Scholion][Scholion2]
 
 ---
 
 ## Main Scholion 2
 
-**Lemma**κλαίοντα λιγέωσ
-**Scholion**πάντας τοὺς ήρωας ἁπλότητος χάριν εὐχερῶς ἐπὶ δάκρυα ἄγει. Ἀγαμέμνονα. Πάτροκλοv Ὀδυσσέα ἐφ οὗ καὶ τὴν παραβολὴν τῆς χείρας ἔλαβεν. αἰεὶ δ' ἀριδάκρυες ἄνδρες ἐσθλοί·λιγέως δὲ ὀξέως ἠ ἡδέως μετα γάρ τε καὶ ἄλγεσι τέρπεταιἀνήρ λιγέως
+**κλαίοντα λιγέως** πάντας τοὺς ήρωας ἁπλότητος χάριν εὐχερῶς ἐπὶ δάκρυα ἄγει. Ἀγαμέμνονα. Πάτροκλοv Ὀδυσσέα ἐφ οὗ καὶ τὴν παραβολὴν τῆς χείρας ἔλαβεν. αἰεὶ δ' ἀριδάκρυες ἄνδρες ἐσθλοί· λιγέως δὲ ὀξέως ἠ ἡδέως μετα γάρ τε καὶ ἄλγεσι τέρπεται ἀνήρ λιγέως
 
-## Translation
-He (Homer) brings all heroes to tears easily for the sake of simplicity. Agamemnon, Patroclus, Odysseus to whom he also applies the simile of the widow. Great men are always very tearful. λιγέως means ὀξέως (sharply) or ἡδέως (pleasantly) for "eventually a man even delights in pain". 
+
+
+>He (Homer) brings all heroes to tears easily for the sake of ?*simplicity*?. Agamemnon, Patroclus, Odysseus to whom he also applies the simile of the widow. Great men are always very tearful. λιγέως means ὀξέως (sharply) or ἡδέως (pleasantly) for "eventually a man even delights in pain". 
+
 
 ---
 
 ## Comparisions
 
-1. Agamenmon
-
-    -Il. 9.13-15
-
-1. Patroclus
- 
-    -Il. 16.2-4
+1. Agamemnon *Il*. 9.13-15
+1. Patroclus *Il*. 16.2-4
+1. Odysseus  *Od*. 8.521-531
     
-1. Odysseus
 
-    -Od. 8.521-531
-    
+
+---
+
+##Question
+
+How does the crying connect in the passages?
+
+
 
 ---
 
@@ -73,7 +75,7 @@ Odysseus shrank and tears wet his cheeks beneath his eyelids like a woman who la
 
 ## Textual Interplay
 
-μετα γάρ τε καὶ ἄλγεσι τέρπεταιἀνήρ (Od.15.400)
+μετα γάρ τε καὶ ἄλγεσι τέρπεται ἀνήρ (Od.15.400)
 
 ---
 
