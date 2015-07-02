@@ -62,7 +62,7 @@ They sat down at the meeting full of grief, and Agamenmon rose pouring tears lik
 
 - *Odyssey* 8.521-531
 
-Odysseus shrank and tears wet his cheeks beneath his eyelids like a woman who laments having fallen around her beloved husband who committed himself to fight for the city of his people and fell as he struggled to fend off the day of despair for his city and children.
+Odysseus melted and tears wet his cheeks beneath his eyelids like a woman who laments having fallen around her beloved husband who committed himself to fight for the city of his people and fell as he struggled to fend off the day of despair for his city and children.
 
 ---
 
@@ -121,13 +121,6 @@ How does the crying connect in the passages?
 
 - Look at possible scholia in Odyssey
 
----
-
-## Other Scholia References
-
-There is also an interlinear over λιγέως
-
-Venetus B has nearly the same Main Scholion
 
 ---
 
