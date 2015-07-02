@@ -1,4 +1,4 @@
-Paleography: done
+Paleography: done, validated
 
 Text to Image: done
 
