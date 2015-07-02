@@ -1,5 +1,5 @@
-Paleography: done, validated, verified
+##Paleography:## done, validated, verified
 
-Text to Image: done
+##Text to Image:## done
 
-Hard copy editing: done
+##Hard copy editing:## done
