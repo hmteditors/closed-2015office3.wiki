@@ -117,7 +117,7 @@ How does the crying connect in the passages?
 
 ## Continuing Questions
 
-- Why does he do this for ἁπλότητος (simplicity)?
+- What are the other instances of heroes crying in Homer?
 
 - Look at possible scholia in Odyssey
 
