@@ -2,4 +2,4 @@ Paleography: done, validated, verified
 
 Text to Image: done
 
-Hard copy editing: started
+Hard copy editing: done
